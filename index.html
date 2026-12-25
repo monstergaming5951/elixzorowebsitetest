@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elixzoro makes match-grade football jerseys in limited numbered runs. Proper fabric, sharp fits, made for matchday and the street.">
+  <meta name="theme-color" content="#2c2a2f">
+  <title>Elixzoro — Wear Legacy. Football jerseys in limited runs.</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#shop">Skip to the collection</a>
+
+  <div class="announcement">
+    <p><span class="announcement__star" aria-hidden="true">●</span> Free shipping all over India</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap nav">
+      <a class="logo" href="#top" aria-label="Elixzoro — back to top">
+        <img class="logo__img" src="assets/logo-black.png" alt="Elixzoro — Fashion Brand" width="225" height="246">
+      </a>
+
+      <nav class="nav__links" aria-label="Main">
+        <a href="shop.html">Shop</a>
+        <button type="button" data-open-search aria-label="Search jerseys"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg> Search</button>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="bag-btn auth-btn" type="button" data-open-auth aria-label="Sign in or create an account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+          <span class="bag-btn__label" data-auth-label>Sign in</span>
+        </button>
+        <button class="bag-btn" type="button" data-open-cart aria-label="Open your bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+          <span class="bag-btn__label">Bag</span>
+          <span class="bag-count" data-cart-count>0</span>
+        </button>
+        <button class="menu-btn" type="button" data-open-menu aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="hero__kicker"><span class="status-dot" aria-hidden="true"></span> Limited to 120 of each kit</p>
+
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__line"><span>Wear</span></span>
+          <span class="hero__line hero__line--accent"><em>Legacy.</em></span>
+        </h1>
+
+        <p class="hero__lede">Proper football kits for people who take the beautiful game personally. Match-grade fabric, cut for the street, made in small numbered runs.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--dark" href="shop.html">
+            <span>Shop the collection</span>
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="btn btn--text" href="#story">Why Elixzoro <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="hero__proof">
+          <div class="avatars" aria-hidden="true">
+            <span class="avatar avatar--one">MK</span>
+            <span class="avatar avatar--two">AS</span>
+            <span class="avatar avatar--three">LB</span>
+          </div>
+          <div class="hero__proof-copy">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <p><strong>4.9 / 5</strong> from 2,400+ players</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__stage">
+        <div class="stage__grid" aria-hidden="true"></div>
+        <div class="stage__ring" aria-hidden="true"></div>
+        <div class="stage__circle" aria-hidden="true"></div>
+        <div class="stage__ghost" aria-hidden="true"><img src="assets/logo-black.png" alt="" width="225" height="246" loading="eager"></div>
+
+        <div class="hero__art" id="hero-art" aria-hidden="true"></div>
+
+        <div class="hero__badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><path id="badge-circle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs>
+            <text><textPath href="#badge-circle" startOffset="0">ELIXZORO ● WEAR LEGACY ● ELIXZORO ● WEAR LEGACY ● </textPath></text>
+          </svg>
+          <img class="hero__badge-logo" src="assets/logo-white.png" alt="" width="225" height="246">
+        </div>
+
+        <button class="hero__tag" type="button" data-open-product="nocturne" aria-label="View Nocturne 98 home kit">
+          <span class="hero__tag-no" aria-hidden="true">98</span>
+          <span class="hero__tag-copy">
+            <strong>Nocturne '98</strong>
+            <small>Home kit · ₹8,299</small>
+          </span>
+          <span class="hero__tag-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+
+        <span class="hero__side-label" aria-hidden="true">08 kits / 120 each</span>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span>Limited numbered runs</span><i>●</i>
+          <span>Free shipping all over India</span><i>●</i>
+          <span>Made for the beautiful game</span><i>●</i>
+        </div>
+        <div class="ticker__group">
+          <span>Limited numbered runs</span><i>●</i>
+          <span>Free shipping all over India</span><i>●</i>
+          <span>Made for the beautiful game</span><i>●</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHOP -->
+    <section class="shop section" id="shop" aria-labelledby="shop-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span>01</span> The collection</p>
+            <h2 class="display section-title" id="shop-title">Pick your <em>colours.</em></h2>
+          </div>
+          <div class="section-head__aside">
+            <p>Eight kits, four moods. Every shirt is numbered, made in a run of 120 and built to be worn hard.</p>
+            <span class="count-pill" id="result-count" aria-live="polite">8 kits</span>
+          </div>
+        </div>
+
+        <div class="shop__bar reveal">
+          <div class="filters" role="group" aria-label="Filter kits by type">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All kits <span>8</span></button>
+            <button class="filter" type="button" data-filter="home" aria-pressed="false">Home <span>3</span></button>
+            <button class="filter" type="button" data-filter="away" aria-pressed="false">Away <span>2</span></button>
+            <button class="filter" type="button" data-filter="third" aria-pressed="false">Third <span>2</span></button>
+            <button class="filter" type="button" data-filter="retro" aria-pressed="false">Retro <span>1</span></button>
+          </div>
+          <p class="shop__note"><span aria-hidden="true">●</span> Free shipping all over India</p>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+        <div class="promises reveal" aria-label="Shipping and contact">
+          <div class="promise">
+            <strong>48<span>hrs</span></strong>
+            <h3>Packed and posted</h3>
+            <p>Tracked shipping across India, free on every order. Delivery takes a maximum of 7–14 business days.</p>
+          </div>
+          <div class="promise-contact">
+            <h3>Talk to us directly</h3>
+            <p>Questions about a kit, a size or an order? Call, message or email us.</p>
+            <ul class="promise-contact__list">
+              <li><a href="tel:+918777595501"><span>Phone</span><strong>+91 8777595501</strong></a></li>
+              <li><a href="https://www.instagram.com/elixzoro/" target="_blank" rel="noopener"><span>Instagram</span><strong>@elixzoro</strong></a></li>
+              <li><a href="mailto:elixzoro2025@gmail.com"><span>Email</span><strong>elixzoro2025@gmail.com</strong></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STANDARD -->
+    <section class="standard section--dark" id="story" aria-labelledby="story-title">
+      <div class="wrap standard__grid">
+        <div class="standard__copy reveal">
+          <p class="eyebrow eyebrow--lime"><span>02</span> The Elixzoro standard</p>
+          <h2 class="display display--light section-title" id="story-title">Built for <em>legacy.</em></h2>
+          <p class="standard__lede">A football shirt should feel like it belongs to you from the first whistle. So we obsessed over the weight of the fabric, the fall of the collar and the fit across the shoulders. Then we made only 120 of each.</p>
+
+          <div class="spec-list">
+            <div class="spec">
+              <span class="spec__no">01</span>
+              <div>
+                <h3>The fabric</h3>
+                <p>190 GSM recycled jacquard with four-way stretch. Heavy enough to hang properly, light enough for a full match.</p>
+              </div>
+            </div>
+            <div class="spec">
+              <span class="spec__no">02</span>
+              <div>
+                <h3>The fit</h3>
+                <p>A sharp, regular cut with room to move. True to size for matchday, one size up for an easy street fit.</p>
+              </div>
+            </div>
+            <div class="spec">
+              <span class="spec__no">03</span>
+              <div>
+                <h3>The finish</h3>
+                <p>Ribbed collar and cuffs, twin-needle hems, woven hem tag and your kit number on the chest. No loose threads.</p>
+              </div>
+            </div>
+          </div>
+
+          <a class="btn btn--lime" href="shop.html">
+            <span>Find your kit</span>
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+
+        <div class="standard__visual reveal">
+          <div class="swatch-board" aria-hidden="true">
+            <span class="swatch-board__ghost"><img src="assets/logo-white.png" alt="" width="225" height="246"></span>
+            <span class="swatch-board__sun"></span>
+            <span class="swatch-board__grid"></span>
+            <div class="swatch-board__art" id="standard-art"></div>
+            <div class="swatch-board__sticker"><strong>190</strong><span>gsm match weave</span></div>
+            <div class="swatch-board__tag">
+              <span>On the board</span>
+              <strong>Verde '86 — Home</strong>
+            </div>
+            <span class="swatch-board__side">Engineered for every minute</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews section" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="reviews__head reveal">
+          <div>
+            <p class="eyebrow"><span>03</span> Customer reviews</p>
+            <h2 class="display section-title" id="reviews-title">Loved on &amp; <em>off</em> the pitch.</h2>
+          </div>
+          <div class="score">
+            <strong>4.9</strong>
+            <div>
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <p>From 2,400+ players</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-controls reveal" role="group" aria-label="Find a review">
+          <label class="review-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            <input id="review-search" type="search" placeholder="Search reviews" aria-label="Search reviews" autocomplete="off">
+          </label>
+          <div class="review-filter" role="group" aria-label="Filter reviews by rating">
+            <button class="review-pill is-active" type="button" data-review-rating="all" aria-pressed="true">All</button>
+            <button class="review-pill" type="button" data-review-rating="5" aria-pressed="false">5 ★</button>
+            <button class="review-pill" type="button" data-review-rating="4" aria-pressed="false">4 ★</button>
+            <button class="review-pill" type="button" data-review-rating="3" aria-pressed="false">3 ★</button>
+            <button class="review-pill" type="button" data-review-rating="2" aria-pressed="false">2 ★</button>
+            <button class="review-pill" type="button" data-review-rating="1" aria-pressed="false">1 ★</button>
+          </div>
+        </div>
+        <p class="reviews__empty" id="reviews-empty" role="status" hidden>No reviews match your search.</p>
+
+        <div class="reviews__grid" id="reviews-grid">
+          <figure class="review review--paper reveal" style="--i:0" data-rating="5">
+            <span class="review__quote" aria-hidden="true">“</span>
+            <div class="review__stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote>The fabric is unreal. It feels like a proper match shirt, but the cut is sharp enough for dinner after. I've already ordered a second one.</blockquote>
+            <figcaption>
+              <span class="review__avatar review__avatar--orange" aria-hidden="true">MK</span>
+              <span><strong>Maya K.</strong><small>Nocturne '98 · Verified buyer</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review review--lime reveal" style="--i:1" data-rating="5">
+            <span class="review__quote" aria-hidden="true">“</span>
+            <div class="review__stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote>Finally, a jersey that doesn't look like a costume. The Verde is even better in person — deep green, gold trim, zero cheap shine.</blockquote>
+            <figcaption>
+              <span class="review__avatar review__avatar--ink" aria-hidden="true">AS</span>
+              <span><strong>Arjun S.</strong><small>Verde '86 · Verified buyer</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review review--ink reveal" style="--i:2" data-rating="5">
+            <span class="review__quote" aria-hidden="true">“</span>
+            <div class="review__stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote>Bought it for five-a-side, wore it all weekend. Shipping was fast and the packaging felt like a gift. Elixzoro gets it.</blockquote>
+            <figcaption>
+              <span class="review__avatar review__avatar--lime" aria-hidden="true">LB</span>
+              <span><strong>Louis B.</strong><small>Soleil · Verified buyer</small></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="write-review__panel reveal" id="write-review">
+          <div class="write-review__copy">
+            <p class="eyebrow eyebrow--lime"><span>04</span> Your turn</p>
+            <h2 class="display display--light section-title" id="write-title">Write a <em>review.</em></h2>
+            <p class="write-review__lede">Bought a kit? Tell other players how it fits and feels. Your review goes live on this page right away.</p>
+          </div>
+
+          <form class="review-form" id="review-form" novalidate>
+            <div class="review-form__row">
+              <label for="review-name">Your name</label>
+              <input id="review-name" name="name" type="text" maxlength="60" autocomplete="name" placeholder="Your name" required>
+            </div>
+            <fieldset class="review-form__row">
+              <legend>Your rating</legend>
+              <div class="rating-pick" id="review-rating">
+                <label><input type="radio" name="rating" value="5" required><span>5 ★</span></label>
+                <label><input type="radio" name="rating" value="4"><span>4 ★</span></label>
+                <label><input type="radio" name="rating" value="3"><span>3 ★</span></label>
+                <label><input type="radio" name="rating" value="2"><span>2 ★</span></label>
+                <label><input type="radio" name="rating" value="1"><span>1 ★</span></label>
+              </div>
+            </fieldset>
+            <div class="review-form__row">
+              <label for="review-text">Your review</label>
+              <textarea id="review-text" name="text" rows="4" minlength="10" maxlength="600" placeholder="How is the fit, the fabric, the delivery?" required></textarea>
+            </div>
+            <p class="review-form__msg" id="review-msg" role="status" aria-live="polite"></p>
+            <button class="btn btn--lime" type="submit">
+              <span>Post review</span>
+              <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo logo--light footer__logo" href="#top" aria-label="Elixzoro — back to top">
+            <img class="logo__img" src="assets/logo-white.png" alt="Elixzoro — Fashion Brand" width="225" height="246">
+          </a>
+          <p>The beautiful game, tailored for every day. Limited-numbered kits made to be worn, not saved.</p>
+          <p class="footer__contact">Questions? <button type="button" class="text-link" data-info="contact">Talk to a human</button></p>
+        </div>
+
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h3>Shop</h3>
+            <a href="shop.html">All kits</a>
+            <a href="shop.html?filter=home">Home kits</a>
+            <a href="shop.html?filter=away">Away kits</a>
+            <a href="shop.html?filter=third">Third kits</a>
+            <a href="shop.html?filter=retro">Retro series</a>
+          </div>
+          <div class="footer__col">
+            <h3>Explore</h3>
+            <a href="#story">Our story</a>
+            <a href="#reviews">Reviews</a>
+            <button type="button" class="text-link" data-open-cart>Your bag</button>
+          </div>
+          <div class="footer__col">
+            <h3>Help</h3>
+            <button type="button" class="text-link" data-info="sizes">Size guide</button>
+            <button type="button" class="text-link" data-info="shipping">Shipping &amp; returns</button>
+            <button type="button" class="text-link" data-info="care">Care guide</button>
+            <button type="button" class="text-link" data-info="contact">Contact</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__word" aria-hidden="true">ELIXZORO<span>●</span></div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Elixzoro. All rights reserved.</span>
+        <span>Prices in INR. Built for legacy.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="mobile-menu__top">
+      <a class="logo logo--light" href="#top" aria-label="Elixzoro — back to top">
+        <img class="logo__img" src="assets/logo-white.png" alt="Elixzoro — Fashion Brand" width="225" height="246">
+      </a>
+      <button class="icon-btn icon-btn--light" type="button" data-close-menu aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="shop.html"><span>01</span> Shop</a>
+      <button type="button" data-open-search><span>02</span> Search</button>
+      <a href="#reviews"><span>03</span> Reviews</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p>Free shipping all over India.<br>New kits online now.</p>
+      <div class="mobile-menu__actions">
+        <button class="btn btn--lime" type="button" data-open-auth>
+          <span data-auth-label>Sign in</span>
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span>
+        </button>
+        <button class="btn btn--lime" type="button" data-open-cart>
+          <span>Open your bag</span>
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal" id="product-modal" hidden>
+    <div class="modal__backdrop" data-close-product></div>
+    <div class="modal__panel product-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" tabindex="-1">
+      <button class="icon-btn modal__close" type="button" data-close-product aria-label="Close product details">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="product-modal__art" id="pm-art"></div>
+      <div class="product-modal__content" id="pm-content"></div>
+    </div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div class="drawer" id="cart-drawer" hidden>
+    <div class="drawer__backdrop" data-close-cart></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+      <div class="drawer__head">
+        <h2 id="cart-title">Your bag <em id="cart-count-label">(0)</em></h2>
+        <button class="icon-btn" type="button" data-close-cart aria-label="Close bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="drawer__ship" id="drawer-ship"></div>
+      <div class="drawer__body" id="cart-items"></div>
+      <div class="drawer__foot" id="cart-foot"></div>
+    </aside>
+  </div>
+
+  <!-- INFO MODAL -->
+  <div class="modal" id="info-modal" hidden>
+    <div class="modal__backdrop" data-close-info></div>
+    <div class="modal__panel info-modal" role="dialog" aria-modal="true" aria-labelledby="info-title" tabindex="-1">
+      <button class="icon-btn modal__close" type="button" data-close-info aria-label="Close information">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div id="info-content"></div>
+    </div>
+  </div>
+
+  <!-- ACCOUNT MODAL -->
+  <div class="modal" id="auth-modal" hidden>
+    <div class="modal__backdrop" data-close-auth></div>
+    <div class="modal__panel auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" tabindex="-1">
+      <button class="icon-btn modal__close" type="button" data-close-auth aria-label="Close account">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <p class="eyebrow"><span>●</span> Account</p>
+      <h2 class="info-title" id="auth-title">Welcome to Elixzoro.</h2>
+
+      <div class="auth-tabs" role="tablist" aria-label="Account">
+        <button class="auth-tab is-active" type="button" data-auth-tab="login" role="tab" aria-selected="true">Sign in</button>
+        <button class="auth-tab" type="button" data-auth-tab="register" role="tab" aria-selected="false">Create account</button>
+      </div>
+
+      <form class="auth-form" id="login-form" novalidate>
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" inputmode="email" autocomplete="email" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <p class="auth-msg" id="login-msg" role="status" aria-live="polite"></p>
+        <button class="btn btn--dark" type="submit"><span>Sign in</span></button>
+      </form>
+
+      <form class="auth-form" id="register-form" novalidate hidden>
+        <label for="reg-name">Name</label>
+        <input id="reg-name" name="name" type="text" autocomplete="name" maxlength="60" required>
+        <label for="reg-email">Email</label>
+        <input id="reg-email" name="email" type="email" inputmode="email" autocomplete="email" required>
+        <label for="reg-password">Password (at least 8 characters)</label>
+        <input id="reg-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+        <p class="auth-msg" id="register-msg" role="status" aria-live="polite"></p>
+        <button class="btn btn--dark" type="submit"><span>Create account</span></button>
+      </form>
+
+      <div class="auth-account" id="auth-account" hidden>
+        <p>You are signed in as <strong id="auth-account-name"></strong>.</p>
+        <p class="auth-account__email" id="auth-account-email"></p>
+        <button class="btn btn--dark" type="button" id="logout-btn"><span>Sign out</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH MODAL -->
+  <div class="modal" id="search-modal" hidden>
+    <div class="modal__backdrop" data-close-search></div>
+    <div class="modal__panel search-modal" role="dialog" aria-modal="true" aria-labelledby="search-title" tabindex="-1">
+      <button class="icon-btn modal__close" type="button" data-close-search aria-label="Close search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <p class="eyebrow"><span>●</span> Search</p>
+      <h2 class="info-title" id="search-title">Find your jersey.</h2>
+      <label class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <input id="jersey-search" type="search" placeholder="Search kits, colours, numbers" aria-label="Search jerseys" autocomplete="off">
+      </label>
+      <div class="search-results" id="search-results" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

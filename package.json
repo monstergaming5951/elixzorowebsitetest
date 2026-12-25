@@ -1,0 +1,12 @@
+{
+  "name": "elixzoro-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Elixzoro football jersey storefront with Stripe Checkout, customer reviews and accounts",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
